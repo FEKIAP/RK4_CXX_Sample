@@ -2,6 +2,7 @@
 一个用C++编写的计算机程序，用于生成教学演示所需要的数据，使用RK4算法。
 仅供4ID内部使用。
 日后有空的话会进行GUI化。
+
 A computer program written in C++ for generating data required for teaching demonstrations, using RK4 algorithm.
 For internal use only with 4th ID.
 If I have free time in the future, I will make it GUI based.
