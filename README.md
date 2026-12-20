@@ -8,7 +8,7 @@ For internal use only with 4th ID.
 If I have free time in the future, I will make it GUI based.
 
 使用方法：
-解压后打开.\x64\Release，运行.exe文件。
+解压后打开.\Release，运行.exe文件。
 修改参数后会生成一个“data.csv”文件，里面是数值解。
 将生成的文件在Excel或其他专业作图软件中。
 如果步长够小，直接作散点图，无需二次拟合。
