@@ -1,0 +1,3 @@
+﻿  main.cpp
+F:\Visual Studio projects\VS\RK4\main.cpp(27,12): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  RK4.vcxproj -> F:\Visual Studio projects\VS\RK4\x64\Debug\RK4.exe
